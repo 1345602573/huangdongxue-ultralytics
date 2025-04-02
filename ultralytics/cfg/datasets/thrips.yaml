@@ -1,0 +1,9 @@
+path: ../datasets/thrips.yaml # 注意修改自己NEU-DET数据集的路径
+train: D:\\00Dataset\\huangdongxue_thrip\\trips-split\train\images  # train images
+val: D:\\00Dataset\\huangdongxue_thrip\\trips-split\val\images  # val images
+test: D:\\00Dataset\\huangdongxue_thrip\\trips-split\test\images  # test images
+
+# Classes
+nc: 1
+names:
+  0: thrip
